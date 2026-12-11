@@ -1,0 +1,27 @@
+
+name: RavexTPA
+version: 1.0.0
+main: me.ravex.tpa.RavexTPA
+api-version: '26.2'
+author: Ravex
+description: Custom teleport request system for RavexSMP
+
+commands:
+  tpa:
+    description: Open the TPA player selection menu
+    usage: /tpa
+    permission: ravextpa.use
+
+  tpahere:
+    description: Open the TPAHere player selection menu
+    usage: /tpahere
+    permission: ravextpa.use
+
+permissions:
+  ravextpa.use:
+    description: Allows players to use TPA and TPAHere
+    default: true
+
+  ravextpa.admin:
+    description: Allows access to RavexTPA administration
+    default: op
